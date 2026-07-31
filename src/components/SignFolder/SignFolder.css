@@ -1,0 +1,76 @@
+.sign-in-bgContainer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.sign-in-card-container {
+  background-color: #1b1b1b;
+  border: 1px solid #585454;
+  border-radius: 10px;
+  padding: 30px 45px;
+  min-width: 350px;
+  color: #e0edef;
+}
+
+.sign-in-details-card {
+  text-align: center;
+}
+
+.sign-in-details-card > h2 {
+  color: #fbf7f7;
+  margin-bottom: 4px;
+}
+
+.sign-in-details-card > p {
+  color: #cdc2c2;
+  margin-top: 6px;
+}
+
+.img-card {
+  display: flex;
+  justify-content: center;
+}
+.signIn-food-img {
+  height: 80px;
+  width: 80px;
+  object-fit: cover;
+}
+
+.input-field-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.input-field-card > label {
+  font-size: 16px;
+  color: #9e9c9c;
+  font-weight: 550;
+}
+
+.input-field-card > input {
+  height: 30px;
+  background-color: #000;
+  color: #6a6464;
+  border: 2px solid #968a8a;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.signIn-btn {
+  background-color: #d34e06;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 100%;
+  height: 50px;
+  margin-top: 20px;
+  border: none;
+}
