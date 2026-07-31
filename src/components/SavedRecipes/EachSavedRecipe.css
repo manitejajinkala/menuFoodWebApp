@@ -1,0 +1,71 @@
+.each-recipe-card {
+  list-style-type: none;
+  max-width: 300px;
+  border: 1px solid #a5a2a2;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.each-recipe-img-card {
+  position: relative;
+  display: inline-block;
+}
+
+.each-recipe-img-card > img {
+  height: 150px;
+  width: 300px;
+  object-fit: cover;
+}
+
+.each-recipe-img-card > span {
+  position: absolute;
+  display: block;
+  top: 10px;
+  right: 10px;
+  color: #fff;
+  border: none;
+  font-size: 10px;
+  font-weight: bold;
+  border-radius: 12px;
+  padding: 4px 10px;
+}
+
+.veg-label {
+  background-color: #02571a;
+}
+
+.non-veg-style-label {
+  background-color: #a81a1a;
+}
+
+.each-recipe-card-details {
+  color: #a5a2a2;
+  padding: 6px 25px;
+  background-color: #2a2929;
+}
+
+.each-recipe-card-category {
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: orangered;
+  margin: 0px;
+}
+
+.each-recipe-card-details > h3 {
+  color: #fff;
+  margin: 10px 0;
+}
+
+.each-recipe-card-details > button {
+  background-color: transparent;
+  border: 1px solid red;
+  border-radius: 12px;
+  padding: 10px 25px;
+  font-size: 14px;
+  font-weight: bold;
+  color: red;
+  width: 100%;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
