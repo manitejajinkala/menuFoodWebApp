@@ -1,0 +1,61 @@
+.each-dish-card {
+  list-style-type: none;
+  overflow: hidden;
+  max-width: 400px;
+  border-radius: 10px;
+  border: 1px solid #b9adad;
+}
+.img-container {
+  position: relative;
+  display: inline-block;
+}
+
+.img-container img {
+  display: block;
+  width: 400px;
+  object-fit: cover;
+  max-height: 200px;
+}
+
+.img-container span {
+  color: #fff;
+  border: none;
+  font-size: 10px;
+  font-weight: bold;
+  border-radius: 12px;
+  padding: 4px 10px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.veg-label {
+  background-color: #02571a;
+}
+
+.non-veg-style-label {
+  background-color: #a81a1a;
+}
+
+.dish-details-card {
+  padding: 5px 20px;
+}
+
+.dish-details-card label {
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: orangered;
+}
+
+.dish-details-card h3 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.dish-details-card p {
+  font-size: 12px;
+  font-weight: bold;
+  color: #f7e5e5;
+}

@@ -1,0 +1,35 @@
+.admin-section {
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.admin-section-details > h2 {
+  margin-top: 12px;
+  font-size: 30px;
+  margin-bottom: 0px;
+}
+
+.admin-section-details > p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #bad0d0;
+}
+
+.admin-card-buttons {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+}
+
+.admin-card-buttons > li > button {
+  background-color: transparent;
+  color: #eff7f7;
+  border-radius: 8px;
+  border: 1px solid #b0a7a7;
+  padding: 10px;
+  font-size: 14px;
+  margin: 0 5px;
+  cursor: pointer;
+}

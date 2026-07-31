@@ -1,0 +1,23 @@
+import "./EachDishItem.css";
+
+const EachDishItem = ({ dishDetails }) => {
+  const { name, image, description, category, isVeg, servings } = dishDetails;
+  return (
+    <li className="each-dish-card">
+      <div className="img-container">
+        <img src={image} alt={`${name} image`} />
+        <span className={isVeg ? "veg-label" : "non-veg-style-label"}>
+          {isVeg ? "VEG" : "NON-VEG"}
+        </span>
+      </div>
+      <div className="dish-details-card">
+        <label>{category}</label>
+        <h3>{name}</h3>
+        <p>{description}</p>
+        <p>{servings} </p>
+      </div>
+    </li>
+  );
+};
+
+export default EachDishItem;

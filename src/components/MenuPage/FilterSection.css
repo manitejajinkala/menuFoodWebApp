@@ -1,0 +1,58 @@
+.allmenu-background-section {
+  border: 1px solid #c7bebe;
+  border-radius: 12px;
+  width: 1200px;
+  padding: 20px 40px;
+}
+
+.filter-card {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding-left: 0px;
+}
+
+.category-name {
+  color: #f4ecec;
+  font-weight: 550;
+  font-size: 18px;
+}
+
+.category-btn {
+  background-color: #000;
+  color: #b4adad;
+  padding: 10px 25px;
+  border: 1px solid #7d7979;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.search-card {
+  display: flex;
+  gap: 20px;
+}
+
+.search-card > input {
+  background-color: #000;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  border: 1px solid #7d7979;
+  max-width: 600px;
+  min-width: 900px;
+  padding: 10px 25px;
+  border-radius: 12px;
+}
+
+.search-card > button {
+  background-color: #d34e06;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 10px 25px;
+  cursor: pointer;
+  height: 40px;
+  border: none;
+}
