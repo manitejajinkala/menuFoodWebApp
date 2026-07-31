@@ -5,7 +5,7 @@ import "./MenuPage.css";
 import EachDishItem from "./EachDishItem";
 
 const MenuPage = () => {
-  //console.log("Data", Data);
+  console.log("Data", Data);
   return (
     <div className="menu-container">
       <div>
