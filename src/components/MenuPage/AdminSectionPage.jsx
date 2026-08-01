@@ -4,11 +4,13 @@ import "./AdminSectionPage.css";
 const allButtons = ["Saved Recipes", "Logout"];
 
 const AdminSectionPage = () => {
+  const userDetails = JSON.parse(localStorage.getItem("party_menu_user"));
+
   return (
     <div className="admin-section">
       <div className="admin-section-details">
         <h2>Party Menu</h2>
-        <p>Welcome, Admin User</p>
+        <p>Welcome, {userDetails.name}</p>
       </div>
 
       <ul className="admin-card-buttons">

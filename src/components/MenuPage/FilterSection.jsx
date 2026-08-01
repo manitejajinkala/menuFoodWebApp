@@ -1,11 +1,19 @@
-//import React from "react";
 import AdminSectionPage from "./AdminSectionPage";
 import "./FilterSection.css";
 
-const allCategories = ["All", "Starter", "Main", "Sides", "Desert"];
-const allDiets = ["All", "Veg", "Non-Veg"];
+const allCategories = ["all", "starter", "main", "sides", "desert"];
+const allDiets = ["all", "Veg", "Non-Veg"];
 
-const FilterSection = () => {
+const FilterSection = (props) => {
+  const {
+    searchQuery,
+    setSearchQuery,
+    selectedCategory,
+    setSelectedCategory,
+    selectedDiet,
+    setSelectedDiet,
+  } = props;
+
   return (
     <div>
       <AdminSectionPage />
@@ -15,7 +23,16 @@ const FilterSection = () => {
           <ul className="filter-card">
             {allCategories.map((eachCategory) => (
               <li key={eachCategory}>
-                <button className="category-btn">{eachCategory}</button>
+                <button
+                  className={
+                    selectedCategory === eachCategory
+                      ? "active category-btn"
+                      : "category-btn"
+                  }
+                  onClick={() => setSelectedCategory(eachCategory)}
+                >
+                  {eachCategory}
+                </button>
               </li>
             ))}
           </ul>
@@ -25,7 +42,16 @@ const FilterSection = () => {
           <ul className="filter-card">
             {allDiets.map((eachDiet) => (
               <li key={eachDiet}>
-                <button className="category-btn">{eachDiet}</button>
+                <button
+                  className={
+                    selectedDiet === eachDiet
+                      ? "active category-btn"
+                      : "category-btn"
+                  }
+                  onClick={() => setSelectedDiet(eachDiet)}
+                >
+                  {eachDiet}
+                </button>
               </li>
             ))}
           </ul>
@@ -33,8 +59,9 @@ const FilterSection = () => {
         <div className="search-card">
           <input
             type="search"
+            value={searchQuery}
             placeholder="Search by name (eg:chicken biryani)"
-            className=""
+            onChange={(e) => setSearchQuery(e.target.value)}
           />
           <button className="search-btn">Search</button>
         </div>

@@ -21,11 +21,18 @@
 
 .category-btn {
   background-color: #000;
-  color: #b4adad;
+  color: #9b9292;
   padding: 10px 25px;
-  border: 1px solid #7d7979;
+  border: 1px solid #a7a4a4;
   border-radius: 12px;
   font-size: 16px;
+  cursor: pointer;
+}
+
+.active {
+  color: #ee0a0a;
+  border: 1px solid #ee0a0a;
+  font-weight: bold;
 }
 
 .search-card {
