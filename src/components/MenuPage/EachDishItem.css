@@ -5,6 +5,10 @@
   border-radius: 10px;
   border: 1px solid #b9adad;
 }
+
+.link {
+  text-decoration: none;
+}
 .img-container {
   position: relative;
   display: inline-block;

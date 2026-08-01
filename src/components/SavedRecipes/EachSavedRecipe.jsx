@@ -1,8 +1,28 @@
 //import React from "react";
 import "./EachSavedRecipe.css";
 
-const EachSavedRecipe = ({ dishDetails }) => {
-  const { image, category, isVeg, name, description, servings } = dishDetails;
+const EachSavedRecipe = ({ dishDetails, onRemove }) => {
+  const { id, image, category, isVeg, name, description, servings } =
+    dishDetails;
+
+  const handleRemoveRecipe = () => {
+    const savedRecipes =
+      JSON.parse(localStorage.getItem("party_menu_saved_recipes")) || [];
+
+    const updatedSavedRecipes = savedRecipes.filter(
+      (eachRecipe) => eachRecipe.id !== id,
+    );
+
+    localStorage.setItem(
+      "party_menu_saved_recipes",
+      JSON.stringify(updatedSavedRecipes),
+    );
+
+    if (onRemove) {
+      onRemove(id);
+    }
+  };
+
   return (
     <li className="each-recipe-card">
       <div className="each-recipe-img-card">
@@ -16,7 +36,7 @@ const EachSavedRecipe = ({ dishDetails }) => {
         <h3>{name}</h3>
         <p>{description} </p>
         <p>{servings} </p>
-        <button>Remove</button>
+        <button onClick={handleRemoveRecipe}>Remove</button>
       </div>
     </li>
   );

@@ -1,6 +1,6 @@
 .menu-container {
   display: flex;
-  justify-content: center;
+  min-width: 1200px;
 }
 
 .no-dishes-found-msg {

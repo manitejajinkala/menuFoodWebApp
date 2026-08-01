@@ -1,0 +1,17 @@
+.notFound {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: 100vh;
+}
+
+.notFound > h2 {
+  color: #d50404;
+}
+
+.notFound > p {
+  color: #958787;
+  font-size: 20px;
+}

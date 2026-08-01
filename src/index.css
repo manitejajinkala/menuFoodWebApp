@@ -6,6 +6,6 @@ body {
   background-color: #131212;
   color: #e8e1e1;
   min-height: 100vh;
-  display: flex;
-  justify-content: center;
+  width: 1200px;
+  transition: all 0.2s ease-in-out;
 }

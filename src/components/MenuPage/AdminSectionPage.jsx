@@ -1,10 +1,18 @@
 //import React from "react";
+import { useNavigate } from "react-router-dom";
 import "./AdminSectionPage.css";
 
-const allButtons = ["Saved Recipes", "Logout"];
-
 const AdminSectionPage = () => {
+  const navigate = useNavigate();
   const userDetails = JSON.parse(localStorage.getItem("party_menu_user"));
+
+  const totalSavedRcipes =
+    JSON.parse(localStorage.getItem("party_menu_saved_recipes")) || [];
+
+  function onHandleLogout() {
+    localStorage.removeItem("party_menu_token");
+    navigate("/signIn");
+  }
 
   return (
     <div className="admin-section">
@@ -13,13 +21,17 @@ const AdminSectionPage = () => {
         <p>Welcome, {userDetails.name}</p>
       </div>
 
-      <ul className="admin-card-buttons">
-        {allButtons.map((eachButton) => (
-          <li key={eachButton}>
-            <button>{eachButton}</button>
-          </li>
-        ))}
-      </ul>
+      <div className="admin-card-buttons">
+        <button
+          onClick={() => {
+            navigate("/saved-recipes");
+          }}
+        >
+          <span>{totalSavedRcipes.length}</span>Saved Recipes
+        </button>
+
+        <button onClick={onHandleLogout}>Log out</button>
+      </div>
     </div>
   );
 };

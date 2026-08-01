@@ -32,7 +32,7 @@
 }
 
 .recipes-btns-card > button {
-  color: #fff;
+  background-color: transparent;
   padding: 10px 24px;
   border: 1px solid #9a9393;
   font-size: 14px;
@@ -41,11 +41,21 @@
 }
 
 .recipes-button {
-  background-color: transparent;
+  color: #fff;
 }
 
 .recipe-btn {
   background-color: #ed6002;
+  color: #fff;
+}
+
+.recipe-btn-saved {
+  background-color: transparent;
+  color: green;
+  border: 1px solid #06ef06;
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .recipes-top-section {

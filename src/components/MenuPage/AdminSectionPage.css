@@ -2,7 +2,6 @@
   color: #fff;
   display: flex;
   justify-content: space-between;
-  align-items: start;
 }
 
 .admin-section-details > h2 {
@@ -23,13 +22,18 @@
   align-items: center;
 }
 
-.admin-card-buttons > li > button {
+.admin-card-buttons > button {
   background-color: transparent;
   color: #eff7f7;
   border-radius: 8px;
   border: 1px solid #b0a7a7;
   padding: 10px;
   font-size: 14px;
-  margin: 0 5px;
+  margin: 10px 5px;
   cursor: pointer;
+}
+
+span {
+  color: orange;
+  margin-right: 10px;
 }
